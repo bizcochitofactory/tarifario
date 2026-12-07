@@ -539,3 +539,17 @@ body.alt-bg-3d {
   max-width: 280px; width: 100%; border-radius: 12px;
   box-shadow: 0 4px 12px rgba(54,65,165,0.1);
 }
+
+/* Dic 2026: los precios no se cortan a la mitad en las tablas */
+table.price-table td:not(:first-child) { word-break: normal; overflow-wrap: normal; white-space: nowrap; }
+/* Tablas anchas: scrollean de costado en celular en vez de apretar/cortar los precios */
+table.price-table:has(th:nth-child(3)) { min-width: 430px; }
+table.price-table:has(th:nth-child(4)) { min-width: 540px; }
+table.price-table:has(th:nth-child(5)) { min-width: 680px; }
+table.price-table:has(th:nth-child(6)) { min-width: 800px; }
+table.price-table:has(th:nth-child(7)) { min-width: 900px; }
+/* Tiempo de producción bajo cada producto */
+.prod-time { font-size: 0.72rem; font-weight: 700; color: var(--violeta); margin: 6px 0 0; }
+/* Punto de entrega pausado */
+.paused { opacity: 0.6; }
+.paused-chip { display: inline-block; margin-left: 4px; padding: 1px 8px; border-radius: 999px; background: #FFE3A8; color: #8A5A00; font-size: 0.68rem; font-weight: 700; white-space: nowrap; }
